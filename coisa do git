@@ -1,0 +1,33 @@
+import random
+import time
+
+gostos = {
+    "Animais": "Gatos e Cachorro",
+    "comida": "Sushi e Lasanha",
+    "desejos": "fazer uma bomba nuclear e o Bob",
+    "biscoito": "Oreo",
+}
+
+nome = input("olá! qual é seu nome?: ")
+
+print("carregando")
+
+time.sleep(3)
+
+print("eu não vou usar o seu nome mesmo. HAHAHHAHAHAHA!")
+
+time.sleep(2)
+
+print("meus gostos são...")
+
+time.sleep(2)
+
+print(gostos)
+
+time.sleep(3)
+
+print("e meu segredo é...")
+
+time.sleep(2)
+
+raise NoneType("achou que eu ia dizer?")
