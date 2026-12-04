@@ -1,0 +1,27 @@
+import random
+import time
+
+simbulos = "+-/*!&$#?=@abcdefghijklnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ1234567890"
+
+def criarUmaSenha(caracteres):
+    novaSenha = ""
+
+    for i in range(caracteres):
+        simbulo = random.choice(simbulos)
+        novaSenha += simbulo
+
+    return novaSenha
+
+NOME = input("Olá! qual é seu nome?: ")
+
+time.sleep(1)
+
+tamanho = int(input("Quantas Caracteres vai ter na sua SENHA?: "))
+
+SENHA = criarUmaSenha(tamanho)
+
+print("criando uma senha...")
+
+time.sleep(3)
+
+print(NOME, "sua nova SENHA será:", SENHA)
